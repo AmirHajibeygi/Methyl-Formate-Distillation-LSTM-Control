@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="ANN_Controller/evaluation_results_200_1000.png" alt="Reported neural-controller evaluation for simulated distillation." width="680">
+
+<sub>Reported neural-controller evaluation for simulated distillation.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | Can recurrent neural models represent column dynamics and support temperature control? |
+| **Method** | Collect simulated process trajectories, train LSTM models and train a controller through a learned plant model. |
+| **Result and scope** | The repository includes predictions and controller figures; surrogate-based performance needs independent closed-loop validation. |
+
+**Contents:** [Project objective](#project-objective) · [Process, data, and variables](#process-data-and-variables) · [Dynamic model 1: drum and sump levels](#dynamic-model-1-drum-and-sump-levels) · [Dynamic model 2: temperatures, composition, and pressure](#dynamic-model-2-temperatures-composition-and-pressure) · [Neural controller trained through the LSTM](#neural-controller-trained-through-the-lstm) · [Repository guide](#repository-guide) · [Reproducing the workflow](#reproducing-the-workflow) · [Scope and limitations](#scope-and-limitations)
+
+**Related projects:** [cuckoo optimization for distillation](https://github.com/AmirHajibeygi/Cuckoo-Optimization-Neural-Distillation-Control) · [distillation process control](https://github.com/AmirHajibeygi/Control-Process-Simulation)
+
+---
+
 > **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
 
 ## Project objective
