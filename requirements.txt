@@ -1,0 +1,11 @@
+# Dependencies inferred from project imports; versions are not pinned or independently verified.
+numpy
+pandas
+tensorflow
+joblib
+matplotlib
+scikit-learn
+scipy
+seaborn
+statsmodels
+openpyxl

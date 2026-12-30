@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite this repository."
+type: software
+title: "LSTM Modeling and Neural Control of a Methyl Formate Distillation Column"
+authors:
+  - given-names: "Amir"
+    family-names: "Hajibeygi"
+  - given-names: "Mobin"
+    family-names: "Vandalvand"
+repository-code: "https://github.com/AmirHajibeygi/Methyl-Formate-Distillation-LSTM-Control"

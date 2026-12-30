@@ -1,5 +1,7 @@
 # Data-Driven Modeling and Neural Control of a Methyl Formate Distillation Column
 
+> **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
+
 ## Project objective
 
 A distillation column is a dynamic, interacting process: a change in a feed, valve, reflux, condenser duty, or reboiler duty can affect several measured variables over time. This project develops recurrent neural models for those responses and then uses a learned model to train a temperature controller. Its purpose is to investigate data-driven dynamic modeling and control, using data obtained from a simulated process.
